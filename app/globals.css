@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    background-color: #faf4fe;
+  }
+}
+ 
+.Logo {
+  font-size: 2rem; /* bada size */
+  font-weight: 800; /* bold */
+  background: linear-gradient(90deg, #7c4dff, #d500f9); /* purple shades gradient */
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text; /* modern browsers ke liye */
+}
+
+.Navli {
+  font-weight: 800; /* bold */
+  background: linear-gradient(90deg, #58506b, #835f83); /* purple shades gradient */
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Navbar animation ended here */
+
+/* Hero section */
+
